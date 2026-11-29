@@ -21,32 +21,12 @@
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-<h2 align="center">Featured Projects</h2>
-
-<div align="center">
-  <img src="assets/projects.svg" width="100%" alt="Featured Projects: LLM Activation Steering, RepoPilot, SubShield"/>
-  <br/><br/>
-  <a href="https://github.com/cyanm002-maker?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-cyanm002--maker-00f5d4?style=for-the-badge&logo=github&logoColor=050507&labelColor=050507" alt="Explore Repositories"/>
-  </a>
-</div>
-
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
-
 <h2 align="center">Tech Arsenal</h2>
 
 <div align="center">
   <img src="assets/skills-marquee.svg" width="100%" alt="skills"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=java,python,js,cpp,react,nodejs,express,flask,mongodb,sqlite,pytorch,git,github,linux,postman&theme=dark&perline=8" alt="tech icons"/>
-</div>
-
-<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
-
-<h2 align="center">Advanced Engineering &amp; Research Focus</h2>
-
-<div align="center">
-  <img src="assets/focus-matrix.svg" width="100%" alt="Advanced Engineering &amp; Research Focus"/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
