@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="215" viewBox="0 0 1200 215">
+  <defs>
+    <filter id="fg" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070a"/>
+      <stop offset="1" stop-color="#0f0f15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Mechanistic Interpretability -->
+  <g transform="translate(10 12)">
+    <rect width="278" height="190" rx="18" fill="url(#fbg)"/>
+    <rect width="278" height="190" rx="18" fill="#00f5d4" fill-opacity="0.03"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#00f5d4" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="115 1050" filter="url(#fg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1165" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Live Activation Wave -->
+    <g transform="translate(22 24)">
+      <rect width="234" height="44" rx="10" fill="#050507" stroke="#1f1f29" stroke-width="1"/>
+      <path d="M12 24 Q32 8, 52 24 T92 24 T132 24 T172 24 T212 24" fill="none" stroke="#00f5d4" stroke-width="2" opacity="0.85">
+        <animate attributeName="d" values="M12 24 Q32 8, 52 24 T92 24 T132 24 T172 24 T212 24;M12 24 Q32 38, 52 24 T92 24 T132 24 T172 24 T212 24;M12 24 Q32 8, 52 24 T92 24 T132 24 T172 24 T212 24" dur="3.2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="52" cy="24" r="3" fill="#ffffff" filter="url(#fg)">
+        <animate attributeName="cx" values="20;214;20" dur="4s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="22" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#00f5d4" letter-spacing="1.2">01 // INTERPRETABILITY</text>
+    <text x="22" y="124" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="800" fill="#f4f4f5">LLM Alignment &amp; Steering</text>
+    <text x="22" y="150" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">Residual-stream probing, activation</text>
+    <text x="22" y="168" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">steering &amp; inference-time hooks</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0s" fill="freeze"/>
+  </g>
+
+  <!-- Card 2: Agentic Orchestration -->
+  <g transform="translate(306 12)">
+    <rect width="278" height="190" rx="18" fill="url(#fbg)"/>
+    <rect width="278" height="190" rx="18" fill="#8b5cf6" fill-opacity="0.03"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="115 1050" filter="url(#fg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1165" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Live Multi-Agent Graph -->
+    <g transform="translate(22 24)">
+      <rect width="234" height="44" rx="10" fill="#050507" stroke="#1f1f29" stroke-width="1"/>
+      <line x1="42" y1="22" x2="117" y2="14" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="42" y1="22" x2="117" y2="30" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="117" y1="14" x2="192" y2="22" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.6"/>
+      <line x1="117" y1="30" x2="192" y2="22" stroke="#8b5cf6" stroke-width="1.5" stroke-opacity="0.6"/>
+      <circle cx="42" cy="22" r="5" fill="#8b5cf6"/>
+      <circle cx="117" cy="14" r="4.5" fill="#a78bfa"/>
+      <circle cx="117" cy="30" r="4.5" fill="#a78bfa"/>
+      <circle cx="192" cy="22" r="5" fill="#00f5d4"/>
+      <circle r="2.5" fill="#ffffff">
+        <animate attributeName="cx" values="42;117;192;42" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="22;14;22;22" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <text x="22" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#a78bfa" letter-spacing="1.2">02 // AGENTIC SYSTEMS</text>
+    <text x="22" y="124" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="800" fill="#f4f4f5">Autonomous AI Pipelines</text>
+    <text x="22" y="150" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">Stateful LangGraph workflows, tool</text>
+    <text x="22" y="168" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">execution &amp; sandboxed code agents</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.2s" fill="freeze"/>
+  </g>
+
+  <!-- Card 3: Distributed & Secure Backends -->
+  <g transform="translate(602 12)">
+    <rect width="278" height="190" rx="18" fill="url(#fbg)"/>
+    <rect width="278" height="190" rx="18" fill="#f72585" fill-opacity="0.03"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#f72585" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="115 1050" filter="url(#fg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1165" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Live Telemetry Bars -->
+    <g transform="translate(22 24)">
+      <rect width="234" height="44" rx="10" fill="#050507" stroke="#1f1f29" stroke-width="1"/>
+      <rect x="24" y="20" width="8" height="14" rx="2" fill="#f72585"><animate attributeName="height" values="14;24;14" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="20;10;20" dur="1.4s" repeatCount="indefinite"/></rect>
+      <rect x="44" y="14" width="8" height="20" rx="2" fill="#f72585" opacity="0.85"><animate attributeName="height" values="20;10;20" dur="1.8s" repeatCount="indefinite"/><animate attributeName="y" values="14;24;14" dur="1.8s" repeatCount="indefinite"/></rect>
+      <rect x="64" y="10" width="8" height="24" rx="2" fill="#f72585"><animate attributeName="height" values="24;12;24" dur="1.6s" repeatCount="indefinite"/><animate attributeName="y" values="10;22;10" dur="1.6s" repeatCount="indefinite"/></rect>
+      <rect x="84" y="18" width="8" height="16" rx="2" fill="#f72585" opacity="0.75"><animate attributeName="height" values="16;26;16" dur="2.0s" repeatCount="indefinite"/><animate attributeName="y" values="18;8;18" dur="2.0s" repeatCount="indefinite"/></rect>
+      <text x="116" y="26" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#f4f4f5">SYS // 99.9% OK</text>
+    </g>
+    <text x="22" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#f72585" letter-spacing="1.2">03 // SYSTEMS &amp; AUTH</text>
+    <text x="22" y="124" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="800" fill="#f4f4f5">Scalable Full-Stack</text>
+    <text x="22" y="150" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">End-to-end OAuth 2.0, webhooks,</text>
+    <text x="22" y="168" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">REST APIs &amp; hardened workspaces</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.4s" fill="freeze"/>
+  </g>
+
+  <!-- Card 4: System Design & Algorithms -->
+  <g transform="translate(898 12)">
+    <rect width="278" height="190" rx="18" fill="url(#fbg)"/>
+    <rect width="278" height="190" rx="18" fill="#00f5d4" fill-opacity="0.03"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="190" rx="18" fill="none" stroke="#00f5d4" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="115 1050" filter="url(#fg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1165" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Live Complexity Curve -->
+    <g transform="translate(22 24)">
+      <rect width="234" height="44" rx="10" fill="#050507" stroke="#1f1f29" stroke-width="1"/>
+      <path d="M18 34 C60 34, 120 26, 214 10" fill="none" stroke="#00f5d4" stroke-width="2" stroke-dasharray="220">
+        <animate attributeName="stroke-dashoffset" values="220;0;220" dur="4.5s" repeatCount="indefinite"/>
+      </path>
+      <text x="20" y="18" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#71717a">O(log n) -> O(1)</text>
+    </g>
+    <text x="22" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#00f5d4" letter-spacing="1.2">04 // ARCHITECTURE</text>
+    <text x="22" y="124" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="18" font-weight="800" fill="#f4f4f5">System Design &amp; DSA</text>
+    <text x="22" y="150" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">Low-latency data structures, DP,</text>
+    <text x="22" y="168" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="12.5" fill="#a1a1aa">graphs &amp; distributed architecture</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.6s" fill="freeze"/>
+  </g>
+</svg>

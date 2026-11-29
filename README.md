@@ -43,10 +43,10 @@
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-<h2 align="center">Achievements &amp; Competitive Programming</h2>
+<h2 align="center">Advanced Engineering &amp; Research Focus</h2>
 
 <div align="center">
-  <img src="assets/achievements.svg" width="100%" alt="achievements"/>
+  <img src="assets/focus-matrix.svg" width="100%" alt="Advanced Engineering &amp; Research Focus"/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
