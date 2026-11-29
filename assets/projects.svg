@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="255" viewBox="0 0 1200 255">
+  <defs>
+    <filter id="pg" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0d24"/>
+      <stop offset="1" stop-color="#140a2e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: LLM Sycophancy Activation Steering -->
+  <g transform="translate(10 12)">
+    <rect width="378" height="230" rx="18" fill="url(#pbg)"/>
+    <rect width="378" height="230" rx="18" fill="#00f5d4" fill-opacity="0.06"/>
+    <rect width="378" height="230" rx="18" fill="none" stroke="#00f5d4" stroke-opacity="0.32" stroke-width="1.5"/>
+    <rect width="378" height="230" rx="18" fill="none" stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-dasharray="140 1200" filter="url(#pg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1340" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="24" y="44" font-size="24">🧠
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="42" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#00f5d4" letter-spacing="0.8">ML INTERPRETABILITY</text>
+    <text x="24" y="78" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" font-weight="800" fill="#ffffff">LLM Activation Steering</text>
+    <text x="24" y="112" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">Extracted GPT-2-small (Layer 6) activations</text>
+    <text x="24" y="134" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">and injected steering vectors via PyTorch hooks</text>
+    <text x="24" y="156" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">to reduce sycophancy without fine-tuning.</text>
+    <rect x="24" y="178" width="330" height="32" rx="10" fill="#00f5d4" fill-opacity="0.1" stroke="#00f5d4" stroke-opacity="0.35"/>
+    <text x="189" y="199" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#00f5d4">Python · PyTorch · TransformerLens</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0s" fill="freeze"/>
+  </g>
+
+  <!-- Card 2: RepoPilot -->
+  <g transform="translate(411 12)">
+    <rect width="378" height="230" rx="18" fill="url(#pbg)"/>
+    <rect width="378" height="230" rx="18" fill="#8b5cf6" fill-opacity="0.06"/>
+    <rect width="378" height="230" rx="18" fill="none" stroke="#8b5cf6" stroke-opacity="0.32" stroke-width="1.5"/>
+    <rect width="378" height="230" rx="18" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-dasharray="140 1200" filter="url(#pg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1340" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="24" y="44" font-size="24">🤖
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="42" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#a78bfa" letter-spacing="0.8">AGENTIC AI · FULL-STACK</text>
+    <text x="24" y="78" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" font-weight="800" fill="#ffffff">RepoPilot — AI Issue Solver</text>
+    <text x="24" y="112" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">LangGraph state-graph pipeline analyzing</text>
+    <text x="24" y="134" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">GitHub issues into unified diffs, with OAuth,</text>
+    <text x="24" y="156" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">JWT auth &amp; sandboxed temp workspaces.</text>
+    <rect x="24" y="178" width="330" height="32" rx="10" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-opacity="0.38"/>
+    <text x="189" y="199" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#c4b5fd">React · Node · LangGraph · Supabase</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.2s" fill="freeze"/>
+  </g>
+
+  <!-- Card 3: SubShield -->
+  <g transform="translate(812 12)">
+    <rect width="378" height="230" rx="18" fill="url(#pbg)"/>
+    <rect width="378" height="230" rx="18" fill="#f72585" fill-opacity="0.06"/>
+    <rect width="378" height="230" rx="18" fill="none" stroke="#f72585" stroke-opacity="0.32" stroke-width="1.5"/>
+    <rect width="378" height="230" rx="18" fill="none" stroke="#f72585" stroke-width="3" stroke-linecap="round" stroke-dasharray="140 1200" filter="url(#pg)">
+      <animate attributeName="stroke-dashoffset" values="0;-1340" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="24" y="44" font-size="24">💳
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </text>
+    <text x="60" y="42" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#f72585" letter-spacing="0.8">PAYPAL HACKATHON · FINTECH</text>
+    <text x="24" y="78" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="20" font-weight="800" fill="#ffffff">SubShield — Sub Manager</text>
+    <text x="24" y="112" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">Full-stack PayPal Sandbox subscription</text>
+    <text x="24" y="134" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">manager with OAuth 2.0, webhook lifecycle</text>
+    <text x="24" y="156" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#c8c8e6">sync, SQL analytics &amp; budget insights.</text>
+    <rect x="24" y="178" width="330" height="32" rx="10" fill="#f72585" fill-opacity="0.12" stroke="#f72585" stroke-opacity="0.38"/>
+    <text x="189" y="199" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="600" fill="#ff7eb6">React · Vite · Express · SQLite · PayPal</text>
+    <animate attributeName="opacity" values="0;1" dur="0.7s" begin="0.4s" fill="freeze"/>
+  </g>
+</svg>

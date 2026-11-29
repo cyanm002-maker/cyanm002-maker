@@ -9,7 +9,14 @@
   <br/>
   <img src="https://komarev.com/ghpvc/?username=cyanm002-maker&label=PROFILE+VIEWS&color=00f5d4&style=for-the-badge&labelColor=0f0c29" alt="views"/>
   <img src="https://img.shields.io/github/followers/cyanm002-maker?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29&logoColor=00f5d4" alt="followers"/>
+  <img src="https://img.shields.io/badge/B.Tech_CSE_(AI%2FML)-RCCIIT_Kolkata-8b5cf6?style=for-the-badge&logo=academia&logoColor=00f5d4&labelColor=0f0c29" alt="education"/>
   <img src="https://img.shields.io/badge/Kolkata-India-00f5d4?style=for-the-badge&logo=googlemaps&logoColor=00f5d4&labelColor=0f0c29" alt="location"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="assets/hero-avatar.jpg" width="82%" alt="Cyan Mandal - AI & Full-Stack Developer"/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
@@ -20,17 +27,29 @@
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+  <img src="assets/projects.svg" width="100%" alt="Featured Projects: LLM Activation Steering, RepoPilot, SubShield"/>
+  <br/><br/>
+  <a href="https://github.com/cyanm002-maker?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-cyanm002--maker-00f5d4?style=for-the-badge&logo=github&logoColor=0f0c29&labelColor=0f0c29" alt="Explore Repositories"/>
+  </a>
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+
 <h2 align="center">⚙️ Tech Arsenal</h2>
 
 <div align="center">
   <img src="assets/skills-marquee.svg" width="100%" alt="skills"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=java,python,js,cpp,react,nodejs,express,flask,mongodb,sqlite,pytorch,sklearn,git,github,linux,postman&theme=dark&perline=8" alt="tech icons"/>
+  <img src="https://skillicons.dev/icons?i=java,python,js,cpp,react,nodejs,express,flask,mongodb,sqlite,pytorch,git,github,linux,postman&theme=dark&perline=8" alt="tech icons"/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
 
-<h2 align="center">🏆 Achievements</h2>
+<h2 align="center">🏆 Achievements &amp; Competitive Programming</h2>
 
 <div align="center">
   <img src="assets/achievements.svg" width="100%" alt="achievements"/>
@@ -63,9 +82,9 @@
 
 <div align="center">
   🔭 Going deeper into <b>LLM interpretability</b> &amp; <b>agentic AI</b><br/>
-  🌱 Sharpening <b>DSA</b> &amp; <b>system design</b><br/>
-  ⚡ Competing in <b>hackathons</b> &amp; shipping real products<br/>
-  📚 Preparing for <b>GATE (DA)</b> alongside building
+  🌱 Sharpening <b>Java DSA</b> (150+ solved) &amp; <b>system design</b><br/>
+  ⚡ Competing in <b>hackathons</b> &amp; shipping real products end to end<br/>
+  🎓 B.Tech CSE (AI/ML) @ <b>RCCIIT, Kolkata</b> (2024 – 2028)
 </div>
 
 <br/>
