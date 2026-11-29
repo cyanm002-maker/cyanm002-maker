@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="395" viewBox="0 0 900 395" xmlns:c2pa="http://c2pa.org/manifest">
 <defs>
-  <linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d24"/><stop offset="1" stop-color="#140a2e"/></linearGradient>
+  <linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07070a"/><stop offset="1" stop-color="#0e0e14"/></linearGradient>
   <linearGradient id="tedge" x1="0" x2="1"><stop offset="0" stop-color="#00f5d4"/><stop offset="0.5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f72585"/></linearGradient>
   <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#8b5cf6" flood-opacity="0.35"/></filter>
   <clipPath id="c0"><rect x="40" y="90" height="30" width="0"><animate attributeName="width" values="0;0;106;106;0" keyTimes="0;0.0312;0.0875;0.97;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>

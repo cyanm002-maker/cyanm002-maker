@@ -1,43 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" xmlns:c2pa="http://c2pa.org/manifest">
-<defs><filter id="g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<g transform="translate(10 10)">
-  <rect width="278" height="170" rx="18" fill="#0d0d24"/>
-  <rect width="278" height="170" rx="18" fill="#00f5d4" fill-opacity="0.07"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#00f5d4" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="0;-1220" dur="5s" repeatCount="indefinite"/></rect>
-  <text x="139" y="62" text-anchor="middle" font-size="36">🏆<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.0s" repeatCount="indefinite"/></text>
-  <text x="139" y="108" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#00f5d4">Finalist</text>
-  <text x="139" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c8c8e6">Hacksagon 2026 · IIITM Gwalior</text>
-  <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.0s" fill="freeze"/>
-</g>
-<g transform="translate(306 10)">
-  <rect width="278" height="170" rx="18" fill="#0d0d24"/>
-  <rect width="278" height="170" rx="18" fill="#8b5cf6" fill-opacity="0.07"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#8b5cf6" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="0;-1220" dur="6s" repeatCount="indefinite"/></rect>
-  <text x="139" y="62" text-anchor="middle" font-size="36">🥉<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.4s" repeatCount="indefinite"/></text>
-  <text x="139" y="108" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#8b5cf6">2nd Runner-Up</text>
-  <text x="139" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c8c8e6">CodeEndGame Hackathon 2026</text>
-  <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.25s" fill="freeze"/>
-</g>
-<g transform="translate(602 10)">
-  <rect width="278" height="170" rx="18" fill="#0d0d24"/>
-  <rect width="278" height="170" rx="18" fill="#f72585" fill-opacity="0.07"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#f72585" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#f72585" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="0;-1220" dur="7s" repeatCount="indefinite"/></rect>
-  <text x="139" y="62" text-anchor="middle" font-size="36">⚡<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.8s" repeatCount="indefinite"/></text>
-  <text x="139" y="108" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#f72585">1400+</text>
-  <text x="139" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c8c8e6">CodeChef Rating</text>
-  <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.5s" fill="freeze"/>
-</g>
-<g transform="translate(898 10)">
-  <rect width="278" height="170" rx="18" fill="#0d0d24"/>
-  <rect width="278" height="170" rx="18" fill="#00f5d4" fill-opacity="0.07"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#00f5d4" stroke-opacity="0.35" stroke-width="1.5"/>
-  <rect width="278" height="170" rx="18" fill="none" stroke="#00f5d4" stroke-width="3" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)"><animate attributeName="stroke-dashoffset" values="0;-1220" dur="8s" repeatCount="indefinite"/></rect>
-  <text x="139" y="62" text-anchor="middle" font-size="36">🧩<animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.2s" repeatCount="indefinite"/></text>
-  <text x="139" y="108" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#00f5d4">150+</text>
-  <text x="139" y="138" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#c8c8e6">Problems · LeetCode &amp; CodeChef</text>
-  <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.75s" fill="freeze"/>
-</g>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1ZTA2MDYzOS0yNjVlLTRjYjYtOTVmOC04MGQzNTA3NjBiN2MAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGiJbbIGPD1Gt47WBA86AYgAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozOWU4MGY0MS00MDI5LTQ4YjEtYjEyNS01NzM2MGVmNzk0NTZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo0lf/oo1vFAOcwm7sRWkdjAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggi8HNoWvCjFasCiBjwrvyIGS/t/1wTQyrNwcwJmuszfWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaBt6NMEnygPCGQAEEwXu9wsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBSNBc2gawo8kirzjxPTu49Fngo1ldhwuR7s3vvxy7J1ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRRHZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVlMDYwNjM5LTI2NWUtNGNiNi05NWY4LTgwZDM1MDc2MGI3Yy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU4ZWZlMzM1LWFlNmItNDRkNC04NWQyLTNiYTU0ZWJmY2Q0NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCLwc2ha8KMVqwKIGPCu/IgZL+3/XBNDKs3BzAma6zN9aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggzvR2t5fTszEwp0TGuGS+v/5Mc9an2iQJukIFHgoQDrqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggGbrnbZaHbfatV4XPwoZewQ+LCW72w92B11OIas0X2h50Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKRT/Vos8X91Gg7QgGpxbaFib+6s/lEElX0YOpIaH0eELBJqdIAk8TMKMU50F0t/q6e3Mc/984beZjpZL3hwHwQ=</c2pa:manifest></metadata></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
+  <defs>
+    <filter id="g" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070a"/>
+      <stop offset="1" stop-color="#0f0f15"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Finalist -->
+  <g transform="translate(10 10)">
+    <rect width="278" height="170" rx="18" fill="url(#abg)"/>
+    <rect width="278" height="170" rx="18" fill="#00f5d4" fill-opacity="0.035"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#00f5d4" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)">
+      <animate attributeName="stroke-dashoffset" values="0;-1220" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(125 32)" stroke="#00f5d4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 2h16v6a8 8 0 0 1-16 0V2z"/>
+      <path d="M6 4H2v3a4 4 0 0 0 4 4"/>
+      <path d="M22 4h4v3a4 4 0 0 1-4 4"/>
+      <line x1="14" y1="16" x2="14" y2="22"/>
+      <line x1="9" y1="22" x2="19" y2="22"/>
+      <animateTransform attributeName="transform" type="translate" values="125 32;125 28;125 32" dur="3.0s" repeatCount="indefinite"/>
+    </g>
+    <text x="139" y="106" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="800" fill="#00f5d4">Finalist</text>
+    <text x="139" y="136" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#a1a1aa">Hacksagon 2026 · IIITM Gwalior</text>
+    <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.0s" fill="freeze"/>
+  </g>
+
+  <!-- Card 2: 2nd Runner-Up -->
+  <g transform="translate(306 10)">
+    <rect width="278" height="170" rx="18" fill="url(#abg)"/>
+    <rect width="278" height="170" rx="18" fill="#8b5cf6" fill-opacity="0.035"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)">
+      <animate attributeName="stroke-dashoffset" values="0;-1220" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(125 32)" stroke="#a78bfa" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="14" cy="14" r="8"/>
+      <path d="M14 2l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z" transform="translate(4 4) scale(0.7)"/>
+      <animateTransform attributeName="transform" type="translate" values="125 32;125 28;125 32" dur="3.4s" repeatCount="indefinite"/>
+    </g>
+    <text x="139" y="106" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="800" fill="#a78bfa">2nd Runner-Up</text>
+    <text x="139" y="136" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#a1a1aa">CodeEndGame Hackathon 2026</text>
+    <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.25s" fill="freeze"/>
+  </g>
+
+  <!-- Card 3: CodeChef 1400+ -->
+  <g transform="translate(602 10)">
+    <rect width="278" height="170" rx="18" fill="url(#abg)"/>
+    <rect width="278" height="170" rx="18" fill="#f72585" fill-opacity="0.035"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#f72585" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)">
+      <animate attributeName="stroke-dashoffset" values="0;-1220" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(125 32)" stroke="#f72585" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="15 2 5 14 14 14 13 24 23 12 14 12 15 2"/>
+      <animateTransform attributeName="transform" type="translate" values="125 32;125 28;125 32" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+    <text x="139" y="106" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="800" fill="#f72585">1400+</text>
+    <text x="139" y="136" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#a1a1aa">CodeChef Rating</text>
+    <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.5s" fill="freeze"/>
+  </g>
+
+  <!-- Card 4: 150+ Problems -->
+  <g transform="translate(898 10)">
+    <rect width="278" height="170" rx="18" fill="url(#abg)"/>
+    <rect width="278" height="170" rx="18" fill="#00f5d4" fill-opacity="0.035"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#1f1f29" stroke-width="1.5"/>
+    <rect width="278" height="170" rx="18" fill="none" stroke="#00f5d4" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="110 1000" filter="url(#g)">
+      <animate attributeName="stroke-dashoffset" values="0;-1220" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(125 32)" stroke="#00f5d4" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="8 7 2 13 8 19"/>
+      <polyline points="20 7 26 13 20 19"/>
+      <line x1="16" y1="5" x2="12" y2="21"/>
+      <animateTransform attributeName="transform" type="translate" values="125 32;125 28;125 32" dur="4.2s" repeatCount="indefinite"/>
+    </g>
+    <text x="139" y="106" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="28" font-weight="800" fill="#00f5d4">150+</text>
+    <text x="139" y="136" text-anchor="middle" font-family="'Segoe UI',system-ui,-apple-system,sans-serif" font-size="13.5" fill="#a1a1aa">Problems · LeetCode &amp; CodeChef</text>
+    <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.75s" fill="freeze"/>
+  </g>
+</svg>
