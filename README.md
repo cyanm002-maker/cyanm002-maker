@@ -76,10 +76,16 @@ class Cyan:
 </div>
 ---
  
-## 📈 Contribution Graph
+## 🐍 Contribution Snake
  
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=cyanm002-maker&bg_color=0f0c29&color=00f5d4&line=00f5d4&point=ffffff&area=true&area_color=302b63&hide_border=true" width="100%" alt="activity graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cyanm002-maker/cyanm002-maker/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/cyanm002-maker/cyanm002-maker/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/cyanm002-maker/cyanm002-maker/output/github-snake-dark.svg" width="100%" />
+</picture>
+<br/>
+<img src="https://ghchart.rshah.org/00f5d4/cyanm002-maker" alt="contribution chart" width="90%"/>
 </div>
 ---
  
